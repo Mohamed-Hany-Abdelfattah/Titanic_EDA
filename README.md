@@ -1,13 +1,18 @@
 <div align="center">
 
+<picture>
+  <source srcset="assets/banner.webp" type="image/webp">
+  <img src="assets/banner.png" alt="Titanic EDA - survival patterns from 891 passengers" width="100%">
+</picture>
+
 # 🚢 Titanic EDA
 
 **Exploratory Data Analysis of the Titanic passenger dataset**
 
 Identify survival trends, anomalies and predictive patterns - and turn them into recommendations.
 
-[![License: MIT](https://img.shields.io/github/license/Mohamed-Hany-Abdelfattah/Mini_Python_6_Titanic_EDA)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/Mohamed-Hany-Abdelfattah/Mini_Python_6_Titanic_EDA)](https://github.com/Mohamed-Hany-Abdelfattah/Mini_Python_6_Titanic_EDA/commits/main)
+[![License: MIT](https://img.shields.io/github/license/Mohamed-Hany-Abdelfattah/Titanic_EDA)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/Mohamed-Hany-Abdelfattah/Titanic_EDA)](https://github.com/Mohamed-Hany-Abdelfattah/Titanic_EDA/commits/main)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-11557C)
