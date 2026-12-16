@@ -6,7 +6,6 @@
 
 Identify survival trends, anomalies and predictive patterns - and turn them into recommendations.
 
-[![CI](https://github.com/Mohamed-Hany-Abdelfattah/Mini_Python_6_Titanic_EDA/actions/workflows/ci.yml/badge.svg)](https://github.com/Mohamed-Hany-Abdelfattah/Mini_Python_6_Titanic_EDA/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/github/license/Mohamed-Hany-Abdelfattah/Mini_Python_6_Titanic_EDA)](LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/Mohamed-Hany-Abdelfattah/Mini_Python_6_Titanic_EDA)](https://github.com/Mohamed-Hany-Abdelfattah/Mini_Python_6_Titanic_EDA/commits/main)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
