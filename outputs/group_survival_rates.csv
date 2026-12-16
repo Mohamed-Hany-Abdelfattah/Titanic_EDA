@@ -1,0 +1,24 @@
+grouping,category,mean,count,sum
+by_sex,female,0.742,314,233.0
+by_sex,male,0.189,577,109.0
+by_pclass,1,0.63,216,136.0
+by_pclass,2,0.473,184,87.0
+by_pclass,3,0.242,491,119.0
+by_age_group,Child (0-12),0.58,69,40.0
+by_age_group,Teen (13-18),0.429,70,30.0
+by_age_group,Adult (19-35),0.358,514,184.0
+by_age_group,Middle (36-50),0.379,174,66.0
+by_age_group,Senior (51+),0.344,64,22.0
+by_embarked,C,0.554,168,93.0
+by_embarked,Q,0.39,77,30.0
+by_embarked,S,0.339,646,219.0
+by_pclass_sex,"(1, 'female')",0.968,94,
+by_pclass_sex,"(1, 'male')",0.369,122,
+by_pclass_sex,"(2, 'female')",0.921,76,
+by_pclass_sex,"(2, 'male')",0.157,108,
+by_pclass_sex,"(3, 'female')",0.5,144,
+by_pclass_sex,"(3, 'male')",0.135,347,
+by_is_alone,0,0.506,354,
+by_is_alone,1,0.304,537,
+by_has_cabin,0,0.3,687,
+by_has_cabin,1,0.667,204,
